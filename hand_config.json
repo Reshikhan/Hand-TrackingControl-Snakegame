@@ -1,0 +1,13 @@
+{
+  "fold_threshold": 0.3600000000000001,
+  "fist_count_required": 5,
+  "angle_cos_threshold": 0.3,
+  "smoothing": 0.5,
+  "boost_threshold": 0.06,
+  "min_magnitude": 0.02800000000000001,
+  "fist_tracks_when_closed": false,
+  "ignore_wrist_movement": true,
+  "wrist_ignore_ratio": 0.8,
+  "wrist_open_ratio": 0.6,
+  "preview_width": 480
+}
